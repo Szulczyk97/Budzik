@@ -1,0 +1,173 @@
+:root{
+	--margines: auto;
+	--wielkosc: 28px;
+	--styl: italic;
+	--rodzina: arial;
+	--kolor: #FF0033;
+}
+
+body{
+	background-image: url("../obrazki_budzik/tapeta_budzik.webp");
+}
+
+#kontener{
+	width: 96%;
+	margin: 20px auto auto auto;
+	text-align: center;
+}
+
+#naglowek{
+	font-family: var(--rodzina);
+	font-size: 40px;
+}
+
+#ustawiony_czas{
+	font-size: var(--wielkosc);
+	font-style: var(--styl);
+	text-decoration: underline;
+	margin: var(--margines);
+	padding: 15px 0px 10px 0px;
+	color: var(--kolor);
+}
+
+#czas{
+	padding: 10px 0px 20px 0px;
+	margin: var(--margines);
+}
+
+#data{
+	font-size: var(--wielkosc);
+	font-family: new times roman;
+}
+
+input{
+	cursor: pointer;
+}
+
+input[type="date"], input[type="time"]{
+	font-size: 26px;
+	background-color: white;
+}
+
+#blad1, #blad2{
+	vertical-align: middle;
+	padding: 1px;
+	font-size: 19px;
+	font-weight: bold;
+	color: red;
+	font-family: var(--rodzina);
+}
+
+input[type="button"]{
+	margin: 8px;
+	padding: 5px;
+	font-size: 27px;
+	border-radius: 5px;
+	background: #999999;
+}
+
+input:enabled:hover{
+	color: var(--kolor);
+}
+
+#minal{
+	font-size: 69px;
+	letter-spacing: 15px;
+	display: none;
+}
+
+#napisy{
+	animation: zmiana 5s ease infinite alternate;
+	transition: color .2s ease .1s;
+}
+
+@keyframes zmiana
+{
+	5%
+	{
+		color: #993366;
+	}
+	10%
+	{
+		color: #660033;
+	}
+	15%
+	{
+		color: #FF9999;
+	}
+	20%
+	{
+		color: #CC99FF;
+	}
+	25%
+	{
+		color: #663399;
+	}
+	30%
+	{
+		color: #CCCCFF;
+	}
+	35%
+	{
+		color: #3300FF;
+	}
+	40%
+	{
+		color: #66CCFF;
+	}
+	45%
+	{
+		color: #99CCCC;
+	}
+	50%
+	{
+		color: #336633;
+	}
+	55%
+	{
+		color: #CCFF99;
+	}
+	60%
+	{
+		color: #99FF00;
+	}
+	65%
+	{
+		color: #CCFF00;
+	}
+	70%
+	{
+		color: #FFFFCC;
+	}
+	75%
+	{
+		color: #FF9900;
+	}
+	80%
+	{
+		color: #CC3300;
+	}
+	85%
+	{
+		color: #FF3333;
+	}
+	90%
+	{
+		color: #DB7093;
+	}
+	95%
+	{
+		color: #FF2400;
+	}
+	100%
+	{
+		color: #FFD600;
+	}
+}
+
+#stopka{
+	margin: 15px 0px 15px 0px;
+	font-size: 18px;
+	font-style: var(--styl);
+	text-shadow: 0.5px 0.5px 1px black;
+}

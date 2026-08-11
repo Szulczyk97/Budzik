@@ -1,0 +1,55 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+			<meta name="description" content="Projekt Budzik - program pozwalający ustawić alarm aktywowany w określonym czasie."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-16/budzik"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 16"/>
+      		<meta property="og:description" content="Budzik - Program Odliczający Czas"/>
+      		<meta property="og:image" content="../favicon-512x512.webp"/>
+
+			<title>Budzik - Program Odliczający Czas</title>
+			<link rel="stylesheet" media="(width >= 1350px)" href="./css_budzik/budzik_domyslne.css"/>
+			<link rel="stylesheet" media="(1000px <= width < 1350px)" href="./css_budzik/budzik_maly_komputer.css"/>
+			<link rel="stylesheet" media="(640px <= width < 1000px)" href="./css_budzik/budzik_tablet.css"/>
+			<link rel="stylesheet" media="(width < 640px)" href="./css_budzik/budzik_telefon.css"/>
+			<link rel="apple-touch-icon" sizes="180x180" href="../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../favicon.ico"/>
+			<script type="text/javascript" src="./skrypty_budzik/budzik.js" defer></script>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek">Ustaw Zegar</div>
+
+					<div id="ustawiony_czas"></div>
+
+					<div id="czas">
+						<div id="data">Ustaw datę i czas:<br/>
+							<input type="date" id="pobierz_date" autocomplete="off"/> <input type="time" id="pobierz_czas" autocomplete="off"/><br/>
+							<div id="blad1"></div>
+							<div id="blad2"></div>
+							<input id="ustaw" type="button" value="Ustaw czas"/>
+						</div>
+					</div>
+
+					<div id="minal">
+						<span id="napisy">CZAS MINĄŁ!</span><br/>
+						<picture>
+							<source srcset="./obrazki_budzik/budzik.gif" media="(width >= 1350px)" width="600px"/>
+							<source srcset="./obrazki_budzik/budzik.gif" media="(1000px <= width < 1350px)" width="500px"/>
+							<source srcset="./obrazki_budzik/budzik.gif" media="(640px <= width < 1000px)" width="400px"/>
+							<img src="./obrazki_budzik/budzik.gif" alt="Dzwoniący budzik" loading="lazy" width="300px"/>
+						</picture>
+					</div>
+
+					<div id="stopka">&copy; 2025 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>
