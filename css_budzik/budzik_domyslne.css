@@ -8,6 +8,7 @@
 
 body{
 	max-width: 1920px;
+	margin: var(--margines);
 	background-image: url("../obrazki_budzik/tapeta_budzik.webp");
 }
 
